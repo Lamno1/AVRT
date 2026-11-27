@@ -1,0 +1,26 @@
+{
+  "title": "Code and Lean 4 Formalization for Attainment and Vanishing Ridge in Total-Variation Repair of Least-Squares Normal Equations",
+  "upload_type": "software",
+  "description": "Numerical scripts, archived example outputs, exact rational arithmetic checkers (Python), and Lean 4.35.0 formalization of the diagonal coordinate results accompanying the manuscript 'Attainment and Vanishing Ridge in Total-Variation Repair of Least-Squares Normal Equations' (submitted to Applied Mathematics & Optimization).",
+  "creators": [
+    {
+      "name": "Nguyen, Van Thong",
+      "affiliation": "University of Economics Ho Chi Minh City",
+      "orcid": "0009-0007-9360-9112"
+    },
+    {
+      "name": "Nguyen, Manh Tuan",
+      "affiliation": "University of Economics Ho Chi Minh City",
+      "orcid": "0000-0002-7158-6550"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Picard condition",
+    "total variation distance",
+    "attainment",
+    "vanishing regularization",
+    "Gram operators",
+    "Lean 4"
+  ]
+}

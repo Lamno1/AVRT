@@ -1,0 +1,396 @@
+'Picard.lemma_4_4_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_5_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_5_eventually_strictly_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_5_6_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_5_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_4_1_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_4_1_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_4_1_item3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_4_1_item5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_4_1_item5_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_4_3_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_4_3_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_4_3_item3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_4_3_item4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_4_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_4_item4a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_4_item4b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.lemma_4_5_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_1_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_1_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_1_item3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_1_item4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_1_item5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_2_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_2_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_2_item2_consequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_2_items345' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_5_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_10_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_10_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_5_10_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_5_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_6_2_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_6_3_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.Dd_le_half_piMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_6_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_6_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_6_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_6_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.thm_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_1_item6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.cor_3_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.prop_3_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.opt_active_le_d : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax → ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → ∀ {k : ℕ}, 1 ≤ k → Picard.H0.mass t * P.a k < t k → t k ≤ P.d k
+'Picard.H0.Model.opt_active_le_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.saturation : ∀ (P : Picard.H0.Model) {Tmax M : ℝ} {t : ℕ → ℝ},
+  P.IsOptimal Tmax M t → P.energy t = ENNReal.ofReal (M ^ 2)
+'Picard.H0.Model.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.inactive_over : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax → ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → ∀ {j : ℕ}, j ≠ 0 → t j < Picard.H0.mass t * P.a j → P.d j < t j
+'Picard.H0.Model.inactive_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.sign_rule : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax →
+      ∀ {t : ℕ → ℝ},
+        P.IsOptimal Tmax M t →
+          ∀ {k : ℕ},
+            k ≠ 0 →
+              (P.d k < t k ↔ P.d k < Picard.H0.mass t * P.a k) ∧
+                (P.d k < Picard.H0.mass t * P.a k → P.d k < t k ∧ t k ≤ Picard.H0.mass t * P.a k)
+'Picard.H0.Model.sign_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.sign_rule_ratio : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax → ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → ∀ {k : ℕ}, k ≠ 0 → (P.d k < t k ↔ P.ratio k < Picard.H0.mass t)
+'Picard.H0.Model.sign_rule_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.value_criterion : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax →
+      ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → (P.rho < Picard.H0.mass t ↔ P.piMinus * P.rho / (1 + P.rho) < P.D t)
+'Picard.H0.Model.value_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.A1 : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M →
+    P.S ≤ Tmax →
+      ∀ {t : ℕ → ℝ},
+        P.IsOptimal Tmax M t →
+          ((∃ (k : ℕ), k ≠ 0 ∧ P.d k < t k) ↔ P.rho < Picard.H0.mass t) ∧
+            (P.rho < Picard.H0.mass t ↔ P.piMinus * P.rho / (1 + P.rho) < P.alphaMix Tmax M)
+'Picard.H0.Model.A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.exists_optimal : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 ≤ M → P.S ≤ Tmax → ENNReal.ofReal (M ^ 2) < P.energy 0 → ∃ (t : ℕ → ℝ), P.IsOptimal Tmax M t
+'Picard.H0.Model.exists_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.not_exists_optimal : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  P.S ≤ Tmax → P.energy 0 ≤ ENNReal.ofReal (M ^ 2) → ¬∃ (t : ℕ → ℝ), P.IsOptimal Tmax M t
+'Picard.H0.Model.not_exists_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.exists_optimal_iff : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 ≤ M → P.S ≤ Tmax → ((∃ (t : ℕ → ℝ), P.IsOptimal Tmax M t) ↔ ENNReal.ofReal (M ^ 2) < P.energy 0)
+'Picard.H0.Model.exists_optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.exists_optimal_of_divergent : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 ≤ M → P.S ≤ Tmax → (¬Summable fun (k : ℕ) => P.u (k + 1) ^ 2) → ∃ (t : ℕ → ℝ), P.IsOptimal Tmax M t
+'Picard.H0.Model.exists_optimal_of_divergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.seq_lsc : ∀ (P : Picard.H0.Model) {Tmax M β : ℝ} {Ms : ℕ → ℝ} {t : ℕ → ℕ → ℝ} {b : ℕ → ℝ},
+  Filter.Tendsto Ms Filter.atTop (nhds M) →
+    (∀ (k : ℕ), P.Feasible Tmax (Ms k) (t k)) →
+      Filter.Tendsto b Filter.atTop (nhds β) →
+        (∀ (k : ℕ), P.D (t k) ≤ b k) →
+          ENNReal.ofReal (M ^ 2) < P.energy 0 →
+            ∃ (ts : ℕ → ℝ) (L : ℝ) (φ : ℕ → ℕ),
+              StrictMono φ ∧
+                (∀ (n : ℕ), Filter.Tendsto (fun (k : ℕ) => t (φ k) n) Filter.atTop (nhds (ts n))) ∧
+                  Filter.Tendsto (fun (k : ℕ) => Picard.H0.mass (t (φ k))) Filter.atTop (nhds L) ∧
+                    P.Feasible Tmax M ts ∧ Picard.H0.mass ts ≤ L ∧ P.D ts ≤ β ∧ (β ≤ P.D ts → Picard.H0.mass ts = L)
+'Picard.H0.Model.seq_lsc' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Picard.H0.Model.l1_of_coord_mass : ∀ {x : ℕ → ℕ → ℝ} {y : ℕ → ℝ},
+  (∀ (k n : ℕ), 0 ≤ x k n) →
+    (∀ (k : ℕ), Summable (x k)) →
+      (∀ (n : ℕ), 0 ≤ y n) →
+        Summable y →
+          (∀ (n : ℕ), Filter.Tendsto (fun (k : ℕ) => x k n) Filter.atTop (nhds (y n))) →
+            Filter.Tendsto (fun (k : ℕ) => Picard.H0.mass (x k)) Filter.atTop (nhds (Picard.H0.mass y)) →
+              Filter.Tendsto (fun (k : ℕ) => ∑' (n : ℕ), |x k n - y n|) Filter.atTop (nhds 0)
+'Picard.H0.Model.l1_of_coord_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.energy_pull_lt : ∀ (P : Picard.H0.Model) {t : ℕ → ℝ},
+  (∀ (k : ℕ), 0 ≤ t k) →
+    t 0 = 0 → (∃ (k : ℕ), t k ≠ P.dd k) → P.energy t < ⊤ → ∀ {l : ℝ}, 0 < l → l ≤ 1 → P.energy (P.pull t l) < P.energy t
+'Picard.H0.Model.energy_pull_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.alphaMix_strictAntiOn : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax → StrictAntiOn (fun (M : ℝ) => P.alphaMix Tmax M) P.Dom
+'Picard.H0.Model.alphaMix_strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.alphaMix_continuousOn : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax → ContinuousOn (fun (M : ℝ) => P.alphaMix Tmax M) P.Dom
+'Picard.H0.Model.alphaMix_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.dom_of_divergent : ∀ (P : Picard.H0.Model),
+  (¬Summable fun (k : ℕ) => P.u (k + 1) ^ 2) → ∀ {M : ℝ}, 1 ≤ M → M ∈ P.Dom
+'Picard.H0.Model.dom_of_divergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.alphaMix_one : ∀ (P : Picard.H0.Model) {Tmax : ℝ}, P.S ≤ Tmax → P.alphaMix Tmax 1 = P.D P.dd
+'Picard.H0.Model.alphaMix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.alphaMix_tendsto_one : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax → Filter.Tendsto (fun (M : ℝ) => P.alphaMix Tmax M) (nhdsWithin 1 P.Dom) (nhds (P.D P.dd))
+'Picard.H0.Model.alphaMix_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.exists_dom_alphaMix_lt : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax → ∀ {η : ℝ}, 0 < η → ∃ M ∈ P.Dom, P.alphaMix Tmax M < η
+'Picard.H0.Model.exists_dom_alphaMix_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.energy_zero_eq_top_of_rho_pos : ∀ (P : Picard.H0.Model), 0 < P.rho → P.energy 0 = ⊤
+'Picard.H0.Model.energy_zero_eq_top_of_rho_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.optimizer_subseq_l1 : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  P.S ≤ Tmax →
+    M ∈ P.Dom →
+      ∀ {Ms : ℕ → ℝ},
+        Filter.Tendsto Ms Filter.atTop (nhds M) →
+          (∀ (k : ℕ), Ms k ∈ P.Dom) →
+            ∀ {t : ℕ → ℕ → ℝ},
+              (∀ (k : ℕ), P.IsOptimal Tmax (Ms k) (t k)) →
+                ∃ (ts : ℕ → ℝ) (φ : ℕ → ℕ),
+                  StrictMono φ ∧
+                    P.IsOptimal Tmax M ts ∧
+                      Filter.Tendsto (fun (k : ℕ) => ∑' (n : ℕ), |t (φ k) n - ts n|) Filter.atTop (nhds 0)
+'Picard.H0.Model.optimizer_subseq_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.threshold : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax →
+    0 < P.rho →
+      P.rho < P.S →
+        ∃ (Mc : ℝ),
+          1 < Mc ∧
+            P.alphaMix Tmax Mc = P.piMinus * P.rho / (1 + P.rho) ∧
+              (∀ (M : ℝ), 1 ≤ M → P.alphaMix Tmax M = P.piMinus * P.rho / (1 + P.rho) → M = Mc) ∧
+                ∀ (M : ℝ) (t : ℕ → ℝ),
+                  1 < M →
+                    P.IsOptimal Tmax M t →
+                      (M < Mc → ∃ (k : ℕ), k ≠ 0 ∧ P.d k < t k) ∧
+                        (Mc ≤ M → ¬∃ (k : ℕ), k ≠ 0 ∧ P.d k < t k) ∧ (M = Mc → Picard.H0.mass t = P.rho)
+'Picard.H0.Model.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.over_inactive_compensation : ∀ (P : Picard.H0.Model) {Tmax M : ℝ} {t : ℕ → ℝ},
+  P.Feasible Tmax M t →
+    Picard.H0.mass t < Tmax →
+      ∀ {j k : ℕ},
+        j ≠ 0 →
+          k ≠ 0 →
+            P.d j ≤ t j →
+              t j < Picard.H0.mass t * P.a j →
+                t k < P.d k →
+                  ∀ {θ : ℝ},
+                    0 < θ →
+                      t j - P.d j ≤ θ →
+                        8 * θ * (1 + Picard.H0.mass t) * (P.p k + P.d k) ^ 2 < P.H t * P.p j ^ 2 * (P.d k - t k) →
+                          ∃ (w : ℕ → ℝ), P.Feasible Tmax M w ∧ P.D w < P.D t
+'Picard.H0.Model.over_inactive_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.kink_phase : ∀ (P : Picard.H0.Model) {Tmax : ℝ},
+  P.S ≤ Tmax →
+    0 < P.rho →
+      P.rho < P.S →
+        (∃ γ > 0, ∃ (N : ℕ), ∀ n ≥ N, P.rho + γ ≤ P.ratio (n + 1)) →
+          ∀ {Mc : ℝ},
+            1 < Mc →
+              P.alphaMix Tmax Mc = P.piMinus * P.rho / (1 + P.rho) →
+                ∃ δ > 0,
+                  ∀ (M : ℝ) (t : ℕ → ℝ),
+                    1 < M →
+                      Mc - δ < M →
+                        M < Mc →
+                          P.IsOptimal Tmax M t →
+                            (∀ (k : ℕ), k ≠ 0 → (P.d k < t k ↔ P.ratio k = P.rho)) ∧
+                              (∀ (k : ℕ), ¬t k < Picard.H0.mass t * P.a k) ∧
+                                ∀ (k : ℕ), k ≠ 0 → P.ratio k = P.rho → t k = Picard.H0.mass t * P.a k
+'Picard.H0.Model.kink_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.optimal_unique : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 ≤ M → P.S ≤ Tmax → ∀ {t t' : ℕ → ℝ}, P.IsOptimal Tmax M t → P.IsOptimal Tmax M t' → t = t'
+'Picard.H0.Model.optimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.optimizer_tendsto_l1 : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  P.S ≤ Tmax →
+    M ∈ P.Dom →
+      ∀ {Ms : ℕ → ℝ},
+        Filter.Tendsto Ms Filter.atTop (nhds M) →
+          (∀ (k : ℕ), Ms k ∈ P.Dom) →
+            ∀ {t : ℕ → ℕ → ℝ},
+              (∀ (k : ℕ), P.IsOptimal Tmax (Ms k) (t k)) →
+                ∀ {ts : ℕ → ℝ},
+                  P.IsOptimal Tmax M ts →
+                    Filter.Tendsto (fun (k : ℕ) => ∑' (n : ℕ), |t k n - ts n|) Filter.atTop (nhds 0)
+'Picard.H0.Model.optimizer_tendsto_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.piMinus_eq : ∀ (P : Picard.H0.Model), P.piMinus = (1 + P.p 0 + P.S) / 2
+'Picard.H0.Model.piMinus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.D_dd_le : ∀ (P : Picard.H0.Model), P.D P.dd ≤ P.S / (1 + P.S)
+'Picard.H0.Model.D_dd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.S_div_lt_half_piMinus : ∀ (P : Picard.H0.Model), P.S / (1 + P.S) < P.piMinus / 2
+'Picard.H0.Model.S_div_lt_half_piMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.opt_mass_lt_one : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 ≤ M → P.S ≤ Tmax → ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → Picard.H0.mass t < 1
+'Picard.H0.Model.opt_mass_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.opt_lt_tbar : ∀ (P : Picard.H0.Model) {Tmax M : ℝ},
+  1 < M → P.S ≤ Tmax → ∀ {t : ℕ → ℝ}, P.IsOptimal Tmax M t → ∀ {k : ℕ}, k ≠ 0 → t k < (P.p k + 3 * P.d k) / 2
+'Picard.H0.Model.opt_lt_tbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.hfun_mid_lt : ∀ (P : Picard.H0.Model) (k : ℕ) {x y : ℝ},
+  0 ≤ x →
+    0 ≤ y →
+      x ≤ (P.p k + 3 * P.d k) / 2 →
+        y ≤ (P.p k + 3 * P.d k) / 2 → x ≠ y → P.hfun k ((x + y) / 2) < (P.hfun k x + P.hfun k y) / 2
+'Picard.H0.Model.hfun_mid_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.hfun_mid_le : ∀ (P : Picard.H0.Model) (k : ℕ) {x y : ℝ},
+  0 ≤ x →
+    0 ≤ y →
+      x ≤ (P.p k + 3 * P.d k) / 2 → y ≤ (P.p k + 3 * P.d k) / 2 → P.hfun k ((x + y) / 2) ≤ (P.hfun k x + P.hfun k y) / 2
+'Picard.H0.Model.hfun_mid_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.H_mid_le : ∀ (P : Picard.H0.Model) {t v : ℕ → ℝ},
+  (∀ (k : ℕ), 0 ≤ t k) →
+    (∀ (k : ℕ), 0 ≤ v k) → Summable t → Summable v → (P.H fun (k : ℕ) => (t k + v k) / 2) ≤ (P.H t + P.H v) / 2
+'Picard.H0.Model.H_mid_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.summable_hfun_of_energy_ne_top : ∀ (P : Picard.H0.Model) {t : ℕ → ℝ},
+  P.energy t ≠ ⊤ → Summable fun (k : ℕ) => P.hfun k (t k)
+'Picard.H0.Model.summable_hfun_of_energy_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.energy_mid_lt : ∀ (P : Picard.H0.Model) {Tmax M : ℝ} {t v : ℕ → ℝ},
+  P.Feasible Tmax M t →
+    P.Feasible Tmax M v →
+      (∀ (k : ℕ), k ≠ 0 → t k ≤ (P.p k + 3 * P.d k) / 2) →
+        (∀ (k : ℕ), k ≠ 0 → v k ≤ (P.p k + 3 * P.d k) / 2) →
+          t ≠ v → (P.energy fun (k : ℕ) => (t k + v k) / 2) < ENNReal.ofReal (M ^ 2)
+'Picard.H0.Model.energy_mid_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.fR (P : Picard.H0.Model) (lam : ℝ) (t : ℕ → ℝ) (k : ℕ) : ℝ
+Picard.H0.Model.energyR (P : Picard.H0.Model) (lam : ℝ) (t : ℕ → ℝ) : ENNReal
+Picard.H0.Model.FeasibleR (P : Picard.H0.Model) (lam Tmax M : ℝ) (t : ℕ → ℝ) : Prop
+Picard.H0.Model.IsOptimalR (P : Picard.H0.Model) (lam Tmax M : ℝ) (t : ℕ → ℝ) : Prop
+Picard.H0.Model.alphaR (P : Picard.H0.Model) (lam Tmax M : ℝ) : ℝ
+Picard.H0.Model.RidgeInfeasible (P : Picard.H0.Model) (lam M : ℝ) : Prop
+def Picard.H0.Model.fR : Picard.H0.Model → ℝ → (ℕ → ℝ) → ℕ → ℝ :=
+fun P lam t k => (t k - P.d k) / (P.p k + t k + lam * (1 + Picard.H0.mass t))
+def Picard.H0.Model.energyR : Picard.H0.Model → ℝ → (ℕ → ℝ) → ENNReal :=
+fun P lam t => ∑' (k : ℕ), ENNReal.ofReal (P.fR lam t k ^ 2)
+def Picard.H0.Model.FeasibleR : Picard.H0.Model → ℝ → ℝ → ℝ → (ℕ → ℝ) → Prop :=
+fun P lam Tmax M t =>
+  (∀ (k : ℕ), 0 ≤ t k) ∧ Summable t ∧ t 0 = 0 ∧ Picard.H0.mass t ≤ Tmax ∧ P.energyR lam t ≤ ENNReal.ofReal (M ^ 2)
+def Picard.H0.Model.IsOptimalR : Picard.H0.Model → ℝ → ℝ → ℝ → (ℕ → ℝ) → Prop :=
+fun P lam Tmax M t => P.FeasibleR lam Tmax M t ∧ ∀ (s : ℕ → ℝ), P.FeasibleR lam Tmax M s → P.D t ≤ P.D s
+def Picard.H0.Model.alphaR : Picard.H0.Model → ℝ → ℝ → ℝ → ℝ :=
+fun P lam Tmax M => sInf (P.D '' {t | P.FeasibleR lam Tmax M t})
+def Picard.H0.Model.RidgeInfeasible : Picard.H0.Model → ℝ → ℝ → Prop :=
+fun P lam M => ENNReal.ofReal (M ^ 2) < P.energyR lam 0
+Picard.H0.Model.fR_zero_index (P : Picard.H0.Model) (lam : ℝ) {t : ℕ → ℝ} (ht : t 0 = 0) :
+  P.fR lam t 0 = -P.p 0 / (P.p 0 + lam * (1 + Picard.H0.mass t))
+Picard.H0.Model.energyR_zero (P : Picard.H0.Model) (t : ℕ → ℝ) : P.energyR 0 t = P.energy t
+Picard.H0.Model.energyR_ne_top (P : Picard.H0.Model) {lam : ℝ} (hlam : 0 < lam) {t : ℕ → ℝ} (ht : ∀ (k : ℕ), 0 ≤ t k)
+  (hs : Summable t) : P.energyR lam t ≠ ⊤
+Picard.H0.Model.energyR_antitone (P : Picard.H0.Model) {lam lam' : ℝ} (hlam : 0 < lam) (hlamlam' : lam ≤ lam')
+  {t : ℕ → ℝ} (ht : ∀ (k : ℕ), 0 ≤ t k) : P.energyR lam' t ≤ P.energyR lam t
+Picard.H0.Model.energyR_tendsto_energy (P : Picard.H0.Model) {t : ℕ → ℝ} (ht : ∀ (k : ℕ), 0 ≤ t k) (_hs : Summable t) :
+  Filter.Tendsto (fun lam => P.energyR lam t) (nhdsWithin 0 (Set.Ioi 0)) (nhds (P.energy t))
+Picard.H0.Model.alphaR_antitone (P : Picard.H0.Model) {lam lam' Tmax M : ℝ} (hlam : 0 < lam) (hlamlam' : lam ≤ lam')
+  (hT : P.S ≤ Tmax) (hM : 1 ≤ M) : P.alphaR lam' Tmax M ≤ P.alphaR lam Tmax M
+Picard.H0.Model.alphaR_le_alphaMix (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hT : P.S ≤ Tmax)
+  (hM : 1 ≤ M) : P.alphaR lam Tmax M ≤ P.alphaMix Tmax M
+Picard.H0.Model.dd_feasibleR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hT : P.S ≤ Tmax)
+  (hM : P.p 0 / (P.p 0 + lam * (1 + P.S)) ≤ M) (_hM0 : 0 ≤ M) : P.FeasibleR lam Tmax M P.dd
+Picard.H0.Model.saturationR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (_hM : 1 ≤ M) (_hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) : P.energyR lam t = ENNReal.ofReal (M ^ 2)
+Picard.H0.Model.allPosR_interior (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) (hcap : Picard.H0.mass t < Tmax) (k : ℕ) :
+  k ≠ 0 → 0 < t k
+Picard.H0.Model.inactiveR_over_interior (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (_hM : 1 ≤ M)
+  (_hT : P.S ≤ Tmax) (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t)
+  (hcap : Picard.H0.mass t < Tmax) {k : ℕ} (hk : k ≠ 0) (hin : t k < Picard.H0.mass t * P.a k) : P.d k < t k
+Picard.H0.Model.alphaR_tendsto_alphaMix (P : Picard.H0.Model) {Tmax M : ℝ} (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hdiv : P.energy 0 = ⊤) :
+  Filter.Tendsto (fun lam => P.alphaR lam Tmax M) (nhdsWithin 0 (Set.Ioi 0)) (nhds (P.alphaMix Tmax M))
+Picard.H0.Model.optimizerR_tendsto_l1 (P : Picard.H0.Model) {Tmax M : ℝ} (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hdiv : P.energy 0 = ⊤) {lams : ℕ → ℝ} (hlam : ∀ (j : ℕ), 0 < lams j)
+  (hlam0 : Filter.Tendsto lams Filter.atTop (nhds 0)) {t : ℕ → ℕ → ℝ}
+  (ht : ∀ (j : ℕ), P.IsOptimalR (lams j) Tmax M (t j)) {ts : ℕ → ℝ} (hts : P.IsOptimal Tmax M ts) :
+  Filter.Tendsto (fun j => ∑' (n : ℕ), |t j n - ts n|) Filter.atTop (nhds 0)
+Picard.H0.Model.nearOptimizerR_tendsto_l1 (P : Picard.H0.Model) {Tmax M : ℝ} (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hdiv : P.energy 0 = ⊤) {lams : ℕ → ℝ} (hlam : ∀ (j : ℕ), 0 < lams j)
+  (hlam0 : Filter.Tendsto lams Filter.atTop (nhds 0)) {t : ℕ → ℕ → ℝ}
+  (ht : ∀ (j : ℕ), P.FeasibleR (lams j) Tmax M (t j)) {err : ℕ → ℝ} (herr : Filter.Tendsto err Filter.atTop (nhds 0))
+  (hbound : ∀ (j : ℕ), P.D (t j) ≤ P.alphaR (lams j) Tmax M + err j) {ts : ℕ → ℝ} (hts : P.IsOptimal Tmax M ts) :
+  Filter.Tendsto (fun j => ∑' (n : ℕ), |t j n - ts n|) Filter.atTop (nhds 0)
+Picard.H0.Model.exists_optimalR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax) :
+  ∃ t, P.IsOptimalR lam Tmax M t
+Picard.H0.Model.optimizerR_subseq_l1 (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M)
+  (hT : P.S ≤ Tmax) {t : ℕ → ℕ → ℝ} (hfeas : ∀ (j : ℕ), P.FeasibleR lam Tmax M (t j))
+  (hmin : Filter.Tendsto (fun j => P.D (t j)) Filter.atTop (nhds (P.alphaR lam Tmax M))) :
+  ∃ φ ts,
+    StrictMono φ ∧
+      P.IsOptimalR lam Tmax M ts ∧ Filter.Tendsto (fun j => ∑' (n : ℕ), |t (φ j) n - ts n|) Filter.atTop (nhds 0)
+Picard.H0.Model.activeR_lt_d (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) {k : ℕ} (hk : k ≠ 0)
+  (hact : Picard.H0.mass t * P.a k < t k) : t k < P.d k
+Picard.H0.Model.inactiveR_over (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) {k : ℕ} (hk : k ≠ 0)
+  (hin : t k < Picard.H0.mass t * P.a k) : P.d k < t k
+Picard.H0.Model.sign_ruleR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) {k : ℕ} (hk : k ≠ 0) :
+  P.d k < t k ↔ P.ratio k < Picard.H0.mass t
+Picard.H0.Model.kink_tailR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) :
+  ∃ θ > 0, ∀ (k : ℕ), k ≠ 0 → P.p k < θ → t k = Picard.H0.mass t * P.a k
+Picard.H0.Model.kink_tailR_finite (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) :
+  {k | t k ≠ Picard.H0.mass t * P.a k}.Finite
+Picard.H0.Model.kink_tailR_quantitative (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M)
+  (hT : P.S ≤ Tmax) (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) :
+  ∃ κA κI,
+    κA < 0 ∧
+      0 < κI ∧
+        (∀ (k : ℕ), Picard.H0.mass t * P.a k < t k → P.ridgeGrad lam (Picard.H0.mass t) t k = κA) ∧
+          (∀ (k : ℕ), t k < Picard.H0.mass t * P.a k → P.ridgeGrad lam (Picard.H0.mass t) t k = κI) ∧
+            have γ := P.ridgeGamma t κA κI;
+            0 < γ ∧ ∀ (k : ℕ), P.p k < (lam * (1 + Picard.H0.mass t)) ^ 2 * γ / 4 → t k = Picard.H0.mass t * P.a k
+Picard.H0.Model.kink_tailR_card_bound (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M)
+  (hT : P.S ≤ Tmax) (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) :
+  ∃ κA κI,
+    κA < 0 ∧
+      0 < κI ∧
+        (∀ (k : ℕ), Picard.H0.mass t * P.a k < t k → P.ridgeGrad lam (Picard.H0.mass t) t k = κA) ∧
+          (∀ (k : ℕ), t k < Picard.H0.mass t * P.a k → P.ridgeGrad lam (Picard.H0.mass t) t k = κI) ∧
+            have γ := P.ridgeGamma t κA κI;
+            ∀ (s : Finset ℕ),
+              (∀ k ∈ s, t k ≠ Picard.H0.mass t * P.a k) → ↑s.card ≤ 4 / ((lam * (1 + Picard.H0.mass t)) ^ 2 * γ)
+def Picard.H0.Model.ridgeGrad : Picard.H0.Model → ℝ → ℝ → (ℕ → ℝ) → ℕ → ℝ :=
+fun P lam U t k =>
+  have f := P.ridgeCoord lam U t k;
+  2 * f * (1 - f) / (P.p k + t k + lam * (1 + U))
+def Picard.H0.Model.ridgeCoord : Picard.H0.Model → ℝ → ℝ → (ℕ → ℝ) → ℕ → ℝ :=
+fun P lam U t k => (t k - P.d k) / (P.p k + t k + lam * (1 + U))
+def Picard.H0.Model.ridgeGamma : Picard.H0.Model → (ℕ → ℝ) → ℝ → ℝ → ℝ :=
+fun P t κA κI => if ∃ k, t k < Picard.H0.mass t * P.a k then min (-κA) (κI / max 1 (Picard.H0.mass t / 2)) else -κA
+'Picard.H0.Model.fR_zero_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.energyR_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.energyR_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.energyR_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.energyR_tendsto_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.alphaR_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.alphaR_le_alphaMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.dd_feasibleR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.saturationR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.allPosR_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.inactiveR_over_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.alphaR_tendsto_alphaMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.optimizerR_tendsto_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.nearOptimizerR_tendsto_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.exists_optimalR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.optimizerR_subseq_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.activeR_lt_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.inactiveR_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.sign_ruleR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.kink_tailR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.kink_tailR_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.kink_tailR_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Picard.H0.Model.kink_tailR_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Picard.H0.Model.allPosR (P : Picard.H0.Model) {lam Tmax M : ℝ} (hlam : 0 < lam) (hM : 1 ≤ M) (hT : P.S ≤ Tmax)
+  (hP : P.RidgeInfeasible lam M) {t : ℕ → ℝ} (ht : P.IsOptimalR lam Tmax M t) (k : ℕ) : k ≠ 0 → 0 < t k
+'Picard.H0.Model.allPosR' depends on axioms: [propext, Classical.choice, Quot.sound]

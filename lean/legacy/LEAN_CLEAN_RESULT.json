@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "runner_exit_code": 0,
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "reused_compiled_dependency_artifacts": false,
+  "git_source_checkout_commits": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "build_jobs": 9110,
+  "axiom_reports_count": 119,
+  "expected_axiom_reports_count": 119,
+  "axioms_checked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "matches_check_files": true,
+  "watch_started": "2026-11-14T22:01:59.659701+07:00",
+  "completed": "2026-11-15T01:03:03.842895+07:00",
+  "last_log_line": "CLEAN BUILD AND AUDIT COMPLETE",
+  "errors": []
+}

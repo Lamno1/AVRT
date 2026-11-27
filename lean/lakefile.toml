@@ -1,0 +1,22 @@
+name = "PicardMath"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["AMODiagonal"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PicardMath"
+roots = ["PicardMath.H0.KinkPhase", "PicardMath.H0U.Uniqueness", "PicardMath.H0R.All", "PicardMath.H0R.AllPos"]
+
+[[lean_lib]]
+name = "AMODiagonal"
